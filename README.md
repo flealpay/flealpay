@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hi, I'm Alpay 👋
+Data Analyst | Retail & E-commerce Analytics | Istanbul
 
-<!--
-**flealpay/flealpay** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🛠️ Tools & Technologies
+[![Skills](https://skillicons.dev/icons?i=python,postgres,mysql,git,github,vscode,nextjs,react,tailwind,vercel)](https://skillicons.dev)
 
-Here are some ideas to get you started:
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📫 Contact
+[LinkedIn](https://linkedin.com/in/alpaykorkut)
